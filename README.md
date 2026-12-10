@@ -118,7 +118,7 @@ Every push to the `main` branch triggers a fresh production build and deployment
 ---
 
 <p align="center">
-<strong>Designed & Built with ❤️ by Rahul Kumar\</strong>
+<strong>Designed & Built with ❤️ by Rahul Kumar</strong>
 <br/>
-<sub>Keep Learning. Keep Building. Keep Exploring.\</sub>
+<sub>Keep Learning. Keep Building. Keep Exploring.</sub>
 </p>
