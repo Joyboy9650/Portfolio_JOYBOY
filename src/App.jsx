@@ -613,7 +613,7 @@ function App() {
               </p>
             )}
             <p className="form-note">
-              Demo form — connect a backend to receive messages.
+              connect a backend to receive messages.(under PROGRESS)
             </p>
           </form>
         </section>
