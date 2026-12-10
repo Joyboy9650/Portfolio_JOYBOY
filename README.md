@@ -110,13 +110,13 @@ Every push to the `main` branch triggers a fresh production build and deployment
 ## 📬 Connect With Me
 
 - **GitHub:** [https://github.com/Joyboy9650](https://github.com/Joyboy9650)
-- **LinkedIn:** [Add your LinkedIn profile URL]
-- **Email:** [Add your public email address]
+- **LinkedIn:** [https://www.linkedin.com/in/rahul-kumar-407a36202/](https://www.linkedin.com/in/rahul-kumar-407a36202/)
+- **Email:** [Rahulsingh9971264983@gmail.com](Rahulsingh9971264983@gmial.com)
 
 ---
 
 \<p align="center">
-&#x20; \<strong>Designed & Built with ❤️ by Rahul Kumar\</strong>
-&#x20; \<br/>
-&#x20; \<sub>Keep Learning. Keep Building. Keep Exploring.\</sub>
+\<strong>Designed & Built with ❤️ by Rahul Kumar\</strong>
+\<br/>
+\<sub>Keep Learning. Keep Building. Keep Exploring.\</sub>
 \</p>
