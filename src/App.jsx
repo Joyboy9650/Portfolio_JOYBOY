@@ -257,7 +257,7 @@ function App() {
           <div className="about-visual">
             <div className="portrait-frame">
               <img
-                src="/rahul.png"
+                src={`${import.meta.env.BASE_URL}rahul.png`}
                 alt="Rahul Kumar outdoors in the mountains"
                 className="profile-image"
                 loading="lazy"
