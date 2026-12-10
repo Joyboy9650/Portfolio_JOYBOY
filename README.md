@@ -1,8 +1,10 @@
 # 🚀 JOYBOY — Personal Developer Portfolio
 
-\<p align="center">   \<strong>A futuristic digital space showcasing my journey as a Developer, Data Enthusiast & Problem Solver.\</strong> \</p>
+<p align="center">
+  <strong>A futuristic digital space showcasing my journey as a Developer, Data Enthusiast & Problem Solver.</strong>
+</p>
 
-\<p align="center">   \<a href="[https://joyboy9650.github.io/Portfolio_JOYBOY/](https://joyboy9650.github.io/Portfolio_JOYBOY/)">🌐 View Live Portfolio\</a>   ·   \<a href="[https://github.com/Joyboy9650](https://github.com/Joyboy9650)">GitHub Profile\</a> \</p>
+<p align="center">   <a href="[https://joyboy9650.github.io/Portfolio_JOYBOY/](https://joyboy9650.github.io/Portfolio_JOYBOY/)">🌐 View Live Portfolio</a>   ·   <a href="[https://github.com/Joyboy9650](https://github.com/Joyboy9650)">GitHub Profile</a> </p>
 
 ---
 
@@ -115,8 +117,8 @@ Every push to the `main` branch triggers a fresh production build and deployment
 
 ---
 
-\<p align="center">
-\<strong>Designed & Built with ❤️ by Rahul Kumar\</strong>
-\<br/>
-\<sub>Keep Learning. Keep Building. Keep Exploring.\</sub>
-\</p>
+<p align="center">
+<strong>Designed & Built with ❤️ by Rahul Kumar\</strong>
+<br/>
+<sub>Keep Learning. Keep Building. Keep Exploring.\</sub>
+</p>
